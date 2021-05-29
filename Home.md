@@ -9,15 +9,10 @@ A web test automation framework example using pytest-selenium plugin along with 
 
 # Set up
 1. Install Python3
-2. Install required packages by pip3
+2. Install required packages by pip (pip3 in Linux)
 
-`pip3 install -U pytest`
+`pip install -U pytest selenium pytest-html pytest-selenium`
 
-`pip3 install -U selenium`
-
-`pip3 install -U pytest-html`
-
-`pip3 install -U pytest-selenium`
 
 # Run
 Download the code, and run 'pytest' in the same folder. More options are defined in pytest.ini or you can overwrite in CLI parameters.
